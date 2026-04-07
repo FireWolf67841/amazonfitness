@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Deal</title>
+    <style>
+        :root {
+            --primary: #FF9900;
+            --dark: #232F3E;
+            --bg: #f4f4f9;
+        }
+
+        body, html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--bg);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .cta-link {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--dark);
+            padding: 1.5rem 3.5rem;
+            font-size: 2rem;
+            font-weight: 800;
+            text-decoration: none;
+            border-radius: 100px;
+            box-shadow: 0 10px 30px rgba(255, 153, 0, 0.3);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 2px solid transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-link:hover {
+            transform: scale(1.05);
+            background-color: #e68a00;
+            box-shadow: 0 15px 40px rgba(255, 153, 0, 0.45);
+        }
+
+        .cta-link:active {
+            transform: scale(0.98);
+        }
+
+        /* Subtle background animation */
+        body {
+            background: radial-gradient(circle at center, #ffffff 0%, #e2e8f0 100%);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="https://amzn.to/4tRmfd1" target="_blank" class="cta-link">
+            View on Amazon
+        </a>
+    </div>
+
+</body>
+</html>
